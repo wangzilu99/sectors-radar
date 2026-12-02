@@ -1,7 +1,7 @@
 {
   "market": "us",
-  "updated_at": "2026-12-02 03:56:04",
-  "updated_ts": 1796183764040,
+  "updated_at": "2026-12-02 19:24:17",
+  "updated_ts": 1796239457582,
   "sectors": [
     {
       "name": "数字货币",
@@ -22,16 +22,10 @@
       "name": "AI应用",
       "icon": "✨",
       "sym": "AIQ",
-      "chg1d": 2.115,
-      "chg5d": 4.701,
-      "spark": [
-        53.74,
-        53.48,
-        55.48,
-        56.27,
-        57.46
-      ],
-      "price": 57.46
+      "chg1d": null,
+      "chg5d": null,
+      "spark": [],
+      "price": null
     },
     {
       "name": "核电",
@@ -97,16 +91,10 @@
       "name": "汽车",
       "icon": "🚙",
       "sym": "DRIV",
-      "chg1d": 1.991,
-      "chg5d": 5.812,
-      "spark": [
-        25.89,
-        25.8896,
-        26.86,
-        27.275,
-        27.8181
-      ],
-      "price": 27.8181
+      "chg1d": null,
+      "chg5d": null,
+      "spark": [],
+      "price": null
     },
     {
       "name": "有色金属",
@@ -384,10 +372,16 @@
       "name": "小盘股",
       "icon": "📊",
       "sym": "IWM",
-      "chg1d": null,
-      "chg5d": null,
-      "spark": [],
-      "price": null
+      "chg1d": 0.702,
+      "chg5d": 3.68,
+      "spark": [
+        267.14,
+        268.87,
+        273.79,
+        273.6,
+        275.52
+      ],
+      "price": 275.52
     }
   ],
   "news": []

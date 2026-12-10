@@ -1,7 +1,7 @@
 {
   "market": "us",
-  "updated_at": "2026-12-09 22:01:23",
-  "updated_ts": 1796853683858,
+  "updated_at": "2026-12-10 12:15:50",
+  "updated_ts": 1796904950275,
   "sectors": [
     {
       "name": "数字货币",
@@ -322,16 +322,10 @@
       "name": "光通信",
       "icon": "💡",
       "sym": "FIVG",
-      "chg1d": 1.811,
-      "chg5d": -1.03,
-      "spark": [
-        74.6579,
-        76.4466,
-        74.4157,
-        72.8774,
-        74.1975
-      ],
-      "price": 74.1975
+      "chg1d": null,
+      "chg5d": null,
+      "spark": [],
+      "price": null
     }
   ],
   "index": [
@@ -369,16 +363,10 @@
       "name": "道琼斯",
       "icon": "🏛️",
       "sym": "DIA",
-      "chg1d": 0.016,
-      "chg5d": -0.977,
-      "spark": [
-        511.73,
-        507.56,
-        504.42,
-        507.52,
-        507.6
-      ],
-      "price": 507.6
+      "chg1d": null,
+      "chg5d": null,
+      "spark": [],
+      "price": null
     },
     {
       "name": "小盘股",

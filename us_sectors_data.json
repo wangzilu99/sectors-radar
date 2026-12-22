@@ -1,7 +1,7 @@
 {
   "market": "us",
-  "updated_at": "2026-12-22 05:00:55",
-  "updated_ts": 1797915655605,
+  "updated_at": "2026-12-22 07:11:53",
+  "updated_ts": 1797923513817,
   "sectors": [
     {
       "name": "数字货币",
@@ -307,19 +307,31 @@
       "name": "存储芯片",
       "icon": "💾",
       "sym": "MU",
-      "chg1d": null,
-      "chg5d": null,
-      "spark": [],
-      "price": null
+      "chg1d": -0.79,
+      "chg5d": 8.159,
+      "spark": [
+        743.26,
+        801.79,
+        859.81,
+        806.37,
+        800.0
+      ],
+      "price": 800.0
     },
     {
       "name": "光通信",
       "icon": "💡",
       "sym": "FIVG",
-      "chg1d": null,
-      "chg5d": null,
-      "spark": [],
-      "price": null
+      "chg1d": 0.79,
+      "chg5d": 7.414,
+      "spark": [
+        24.675,
+        25.0324,
+        25.8684,
+        26.2967,
+        26.5044
+      ],
+      "price": 26.5044
     }
   ],
   "index": [
@@ -327,28 +339,46 @@
       "name": "标普500",
       "icon": "🇺🇸",
       "sym": "SPY",
-      "chg1d": null,
-      "chg5d": null,
-      "spark": [],
-      "price": null
+      "chg1d": 0.562,
+      "chg5d": 4.882,
+      "spark": [
+        688.57,
+        696.15,
+        719.14,
+        727.39,
+        731.48
+      ],
+      "price": 731.48
     },
     {
       "name": "纳斯达克",
       "icon": "💻",
       "sym": "QQQ",
-      "chg1d": null,
-      "chg5d": null,
-      "spark": [],
-      "price": null
+      "chg1d": 0.013,
+      "chg5d": 7.311,
+      "spark": [
+        626.53,
+        638.94,
+        667.39,
+        677.9,
+        677.99
+      ],
+      "price": 677.99
     },
     {
       "name": "道琼斯",
       "icon": "🏛️",
       "sym": "DIA",
-      "chg1d": null,
-      "chg5d": null,
-      "spark": [],
-      "price": null
+      "chg1d": 0.412,
+      "chg5d": 2.487,
+      "spark": [
+        477.56,
+        479.43,
+        490.23,
+        495.34,
+        497.38
+      ],
+      "price": 497.38
     },
     {
       "name": "小盘股",

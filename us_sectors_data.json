@@ -1,7 +1,7 @@
 {
   "market": "us",
-  "updated_at": "2026-12-24 06:56:09",
-  "updated_ts": 1798095369843,
+  "updated_at": "2026-12-24 12:08:33",
+  "updated_ts": 1798114113018,
   "sectors": [
     {
       "name": "数字货币",
@@ -322,10 +322,16 @@
       "name": "光通信",
       "icon": "💡",
       "sym": "FIVG",
-      "chg1d": null,
-      "chg5d": null,
-      "spark": [],
-      "price": null
+      "chg1d": 0.892,
+      "chg5d": 6.009,
+      "spark": [
+        25.8684,
+        26.2967,
+        26.5044,
+        26.3022,
+        26.5367
+      ],
+      "price": 26.5367
     }
   ],
   "index": [

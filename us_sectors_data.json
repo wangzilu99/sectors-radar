@@ -1,7 +1,7 @@
 {
   "market": "us",
-  "updated_at": "2026-12-30 07:30:09",
-  "updated_ts": 1798615809875,
+  "updated_at": "2026-12-30 12:34:18",
+  "updated_ts": 1798634058875,
   "sectors": [
     {
       "name": "数字货币",
@@ -354,19 +354,31 @@
       "name": "纳斯达克",
       "icon": "💻",
       "sym": "QQQ",
-      "chg1d": null,
-      "chg5d": null,
-      "spark": [],
-      "price": null
+      "chg1d": -0.582,
+      "chg5d": -0.482,
+      "spark": [
+        669.19,
+        677.26,
+        680.84,
+        678.67,
+        674.72
+      ],
+      "price": 674.72
     },
     {
       "name": "道琼斯",
       "icon": "🏛️",
       "sym": "DIA",
-      "chg1d": null,
-      "chg5d": null,
-      "spark": [],
-      "price": null
+      "chg1d": -0.056,
+      "chg5d": 1.291,
+      "spark": [
+        497.12,
+        500.17,
+        504.53,
+        504.08,
+        503.8
+      ],
+      "price": 503.8
     },
     {
       "name": "小盘股",

@@ -1,7 +1,7 @@
 {
   "market": "us",
-  "updated_at": "2026-12-30 12:34:18",
-  "updated_ts": 1798634058875,
+  "updated_at": "2026-12-30 14:55:53",
+  "updated_ts": 1798642553999,
   "sectors": [
     {
       "name": "数字货币",
@@ -127,16 +127,10 @@
       "name": "跨境支付",
       "icon": "💳",
       "sym": "IPAY",
-      "chg1d": -0.877,
-      "chg5d": 1.193,
-      "spark": [
-        47.25,
-        47.49,
-        48.0688,
-        47.91,
-        47.49
-      ],
-      "price": 47.49
+      "chg1d": null,
+      "chg5d": null,
+      "spark": [],
+      "price": null
     },
     {
       "name": "稀土永磁",
@@ -217,16 +211,10 @@
       "name": "零售",
       "icon": "🛒",
       "sym": "XRT",
-      "chg1d": -0.094,
-      "chg5d": 0.639,
-      "spark": [
-        84.48,
-        84.82,
-        84.88,
-        85.07,
-        84.99
-      ],
-      "price": 84.99
+      "chg1d": null,
+      "chg5d": null,
+      "spark": [],
+      "price": null
     },
     {
       "name": "医药",
@@ -384,10 +372,16 @@
       "name": "小盘股",
       "icon": "📊",
       "sym": "IWM",
-      "chg1d": null,
-      "chg5d": null,
-      "spark": [],
-      "price": null
+      "chg1d": -0.236,
+      "chg5d": -0.377,
+      "spark": [
+        265.58,
+        266.77,
+        268.07,
+        267.21,
+        266.58
+      ],
+      "price": 266.58
     }
   ],
   "news": []

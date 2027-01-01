@@ -1,7 +1,7 @@
 {
   "market": "us",
-  "updated_at": "2027-01-01 04:48:29",
-  "updated_ts": 1798778909124,
+  "updated_at": "2027-01-01 07:48:44",
+  "updated_ts": 1798789724455,
   "sectors": [
     {
       "name": "数字货币",
@@ -369,16 +369,10 @@
       "name": "道琼斯",
       "icon": "🏛️",
       "sym": "DIA",
-      "chg1d": -0.91,
-      "chg5d": -1.182,
-      "spark": [
-        504.53,
-        504.08,
-        503.8,
-        498.8,
-        494.26
-      ],
-      "price": 494.26
+      "chg1d": null,
+      "chg5d": null,
+      "spark": [],
+      "price": null
     },
     {
       "name": "小盘股",
